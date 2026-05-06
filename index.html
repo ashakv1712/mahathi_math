@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Outline for 10 Lessons - Mahathi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #0F1574;
+      --primary-light: #878AB9;
+      --orange: #FF6635;
+      --purple: #7058FF;
+      --pink: #FF4F84;
+      --green: #B0EB33;
+      --blue: #2C81ED;
+      --text: #575863;
+      --border: #e8e8f0;
+      --purple-bg: #f1eeff;
+      --gradient: linear-gradient(to right, #FFA41C, #FF4F84, #7058FF, #2C81ED, #B0EB33);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Jost', sans-serif;
+      background: white;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .page {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+
+    .bar {
+      height: 5px;
+      width: 120px;
+      background: var(--gradient);
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      color: var(--primary);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: var(--primary-light);
+      margin-bottom: 32px;
+    }
+
+    .list {
+      border-top: 1px solid var(--border);
+    }
+
+    .row {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .num {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--purple);
+      letter-spacing: 0.05em;
+      min-width: 26px;
+      padding-top: 2px;
+    }
+
+    .label {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--primary);
+      min-width: 220px;
+    }
+
+    .desc {
+      font-size: 0.92rem;
+      color: var(--text);
+      flex: 1;
+    }
+
+    .note {
+      margin-top: 28px;
+      padding: 18px 20px;
+      border-left: 3px solid var(--orange);
+      background: #fff8f5;
+      border-radius: 0 10px 10px 0;
+    }
+
+    .note p {
+      font-size: 0.92rem;
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    @media (max-width: 600px) {
+      .row { flex-direction: column; gap: 3px; }
+      .label { min-width: unset; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+
+    <div class="bar"></div>
+    <h1>Math Outline for 10 Lessons</h1>
+    <p class="subtitle">Mahathi · Strive Enrichment Program</p>
+
+    <div class="list">
+
+      <div class="row">
+        <span class="num">01</span>
+        <span class="label">Magic Squares</span>
+        <span class="desc">Arrange numbers so every row, column, and diagonal sums to the same total — exploring hidden numerical patterns.</span>
+      </div>
+
+      <div class="row">
+        <span class="num">02</span>
+        <span class="label">Egyptian Fractions</span>
+        <span class="desc">Represent numbers using only unit fractions, the way ancient Egyptians did, through puzzles and visual challenges.</span>
+      </div>
+
+      <div class="row">
+        <span class="num">03</span>
+        <span class="label">Counting Without Counting</span>
+        <span class="desc">Learn clever shortcuts and visual methods to count large quantities without going one by one.</span>
+      </div>
+
+      <div class="row">
+        <span class="num">04</span>
+        <span class="label">Fibonacci & Nature</span>
+        <span class="desc">Discover spirals, growth patterns, and Fibonacci numbers hidden throughout nature, art, and architecture.</span>
+      </div>
+
+      <div class="row">
+        <span class="num">05</span>
+        <span class="label">Shape Secrets</span>
+        <span class="desc">Investigate tangrams, composite shapes, symmetry, hidden areas, and geometry illusions.</span>
+      </div>
+
+      <div class="row">
+        <span class="num">06</span>
+        <span class="label">Zebra Puzzles & Logic Mysteries</span>
+        <span class="desc">Solve deduction puzzles using clues, elimination grids, and systematic reasoning.</span>
+      </div>
+
+      <div class="row">
+        <span class="num">07</span>
+        <span class="label">Math Magic & Impossible Tricks</span>
+        <span class="desc">Learn mind-reading style number tricks and uncover the mathematical logic hiding behind them.</span>
+      </div>
+
+      <div class="row">
+        <span class="num">08</span>
+        <span class="label">Different Ways to Calculate</span>
+        <span class="desc">Explore Vedic math, mental math shortcuts, and creative methods mathematicians use to calculate quickly.</span>
+      </div>
+
+      <div class="row">
+        <span class="num">09</span>
+        <span class="label">Probability & Lucky Patterns</span>
+        <span class="desc">Investigate randomness, dice games, prediction experiments, and surprisingly counterintuitive probability puzzles.</span>
+      </div>
+
+      <div class="row">
+        <span class="num">10</span>
+        <span class="label">Patterns, Codes & Secret Rules</span>
+        <span class="desc">Crack hidden rules in sequences, discover pattern machines, and invent mathematical code systems.</span>
+      </div>
+
+    </div>
+
+    <div class="note">
+      <p>
+        This is an outline of topics we plan to explore together — not a strict lesson-by-lesson schedule. Some topics may naturally take more than one session, and that's perfectly okay. For example, before diving into Egyptian Fractions, we might spend time reviewing or building up fraction skills first (like adding fractions with unlike denominators) so that Mahathi can fully engage with the ideas. The goal is genuine understanding, not just coverage.
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
